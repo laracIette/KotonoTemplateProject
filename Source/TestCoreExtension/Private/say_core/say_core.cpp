@@ -3,5 +3,5 @@
 
 void say_core()
 {
-    Log(Normal, "Core !");
+    Log(Info, "Core !");
 }

@@ -3,5 +3,5 @@
 
 void say_editor()
 {
-	Log(Normal, "Editor !");
+	Log(Info, "Editor !");
 }
